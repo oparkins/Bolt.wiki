@@ -10,5 +10,4 @@ The settings file is required for the application to run. The settings file is J
     "HandBrake_DeleteOriginalFile" : "true",
     "OutputDirectory" : "E:\\Video\\",
     "MakeMKV_Min_Seconds" : "2700",
-
 }`
