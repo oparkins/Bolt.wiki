@@ -2,12 +2,12 @@ The settings file is required for the application to run. The settings file is J
 
 ## Example File Contexts
     {
-        "MakeMKV_Location":"X:\\Program Files (x86)\\MakeMKV\\makemkvcon64.exe",
+        "MakeMKV_Location":"C:\\Program Files (x86)\\MakeMKV\\makemkvcon64.exe",
         "MakeMKV_Enabled" : "true",
-        "HandBrake_Location" : "X:\\Program Files\\Handbrake\\HandBrakeCLI.exe",
+        "HandBrake_Location" : "C:\\Program Files\\Handbrake\\HandBrakeCLI.exe",
         "HandBrake_Enabled" : "true",
         "HandBrake_ConvertAllFiles" : "true",
         "HandBrake_DeleteOriginalFile" : "true",
-        "OutputDirectory" : "E:\\Video\\",
+        "OutputDirectory" : "C:\\Video\\",
         "MakeMKV_Min_Seconds" : "2700",
     }
